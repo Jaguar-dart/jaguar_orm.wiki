@@ -53,4 +53,4 @@ Jaguar should have now generated the bean login in class `_UserBean` in the file
 
 ## What's next?
 
-In the next article, we will learn how to use the generated bean logic to perform CRUD operations on the `simple_user` table.
+In the [next article](https://github.com/Jaguar-dart/jaguar_orm/wiki/Performing-simple-CRUD-using-Bean), we will learn how to use the generated bean logic to perform CRUD operations on the `simple_user` table.
