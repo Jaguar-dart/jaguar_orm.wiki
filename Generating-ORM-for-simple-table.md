@@ -14,7 +14,7 @@ class User {
 }
 ```
 
-As you have noticed, the field `id` is declared as non-nullable, auto-incremented **primary key** using [Column spec](https://github.com/Jaguar-dart/jaguar_orm/wiki/Column-spec). For information about more Column specification annotations, look at the [following wiki page](https://github.com/Jaguar-dart/jaguar_orm/wiki/Column-spec).
+The field `id` is declared as non-nullable, auto-incrementing **primary key** using [Column spec annotation](https://github.com/Jaguar-dart/jaguar_orm/wiki/Column-spec). For information about more Column specification annotations, visit the following [wiki page](https://github.com/Jaguar-dart/jaguar_orm/wiki/Column-spec).
 
 Now, let us request Jaguar to generate bean logic for our model:
 
