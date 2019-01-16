@@ -9,3 +9,19 @@
 * [Drop table](https://github.com/Jaguar-dart/jaguar_orm/wiki/Drop-table-statement)
 
 # Expression
+
+> TODO
+
+# Adapter
+
+> TODO
+
+# ORM
+
+* Bean
+* Simple table
+* Relations
+  * One-to-one
+  * One-to-many
+  * Many-to-many
+* Reflexive
