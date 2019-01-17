@@ -41,13 +41,13 @@ SELECT * FROM people AS p;
 Use `table` optional parameter of `selAll` method to specify table from which all columns shall be fetched.
 
 ```dart
-var find = Find("people").selAll('address');
+var find = Find("people", alias: 'p').selAll('p');
 ```
 
 The above statement is equivalent to:
 
 ```sql
-SELECT address.* FROM people AS p ...;
+SELECT p.* FROM people AS p;
 ```
 
 ## Selecting columns by name
@@ -85,7 +85,21 @@ The matching rows will be returned as:
 }
 ```
 
+Use `table` parameter of `sel` method to specify which table the column belongs to:
+
+```dart
+var find = Find("people", alias: 'p').sel('name', table: 'p').sel('age', table: 'p');
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT p.name, p.age FROM people as p;
+```
+
 ## Selecting multiple columns with one call
+
+Use `selMany` method to select multiple columns from a table with a single call.
 
 > TODO
 
