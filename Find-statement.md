@@ -129,7 +129,7 @@ SELECT p.name, p.age FROM people as p;
 
 # Joining
 
-Use [`innerJoin`][innerJoin], [`leftJoin`][leftJoin], [`rightJoin`][rightJoin], [`fullJoin`][fullJoin] and [`crossJoin`][crossJoin] methods to perform inner, left, right, full and cross joins respectively on SELECT statement.
+Use [`innerJoin`][Doc.Find.innerJoin], [`leftJoin`][Doc.Find.leftJoin], [`rightJoin`][Doc.Find.rightJoin], [`fullJoin`][Doc.Find.fullJoin] and [`crossJoin`][Doc.Find.crossJoin] methods to perform inner, left, right, full and cross joins respectively on SELECT statement.
 
 The optional `alias` parameter can be used to provide an alias to the joined table. 
 
