@@ -129,7 +129,24 @@ SELECT p.name, p.age FROM people as p;
 
 # Joining
 
-> TODO
+Use `innerJoin`, `leftJoin`, `rightJoin`, `fullJoin`,  and `crossJoin` methods to perform inner, left, right, full and cross joins respectively on SELECT statement.
+
+The optional `alias` parameter can be used to provide an alias to the joined table. 
+
+Provide the join condition by using subsequent `joinOn` method.
+
+```dart
+final find = Find('people').selAll().selAll('address')
+  .innerJoin('address').joinOn(Field('people.id').eqF('address.pid'));
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT *, address.* FROM people INNER JOIN address ON people.id = address.pid;
+```
+
+Refer [Conditional expressions]() article to learn how to write join conditions.
 
 # Executing the find statement
 
