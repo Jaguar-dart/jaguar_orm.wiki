@@ -26,7 +26,7 @@ SELECT * FROM people as p;
 
 ## Selecting all columns
 
-`selAll` method can be used to request fetching of all columns from the database.
+[`selAll`][Doc.Find.selAll] method can be used to request fetching of all columns from the database.
 
 ```dart
 var find = Find("people").selAll();
@@ -52,7 +52,7 @@ SELECT p.* FROM people AS p;
 
 ## Selecting columns by name
 
-Individual columns can be selected using `sel` method.
+Individual columns can be selected using [`sel`][Doc.Find.sel] method.
 
 ```dart
 var find = Find("people").sel('name').sel('age');
@@ -99,7 +99,7 @@ SELECT p.name, p.age FROM people as p;
 
 ## Selecting multiple columns with one call
 
-Use `selMany` method to select multiple columns from a table with a single call.
+Use [`selMany`][Doc.Find.selMany] method to select multiple columns from a table with a single call.
 
 ```dart
 var find = Find("people").selMany(['name', 'age']);
@@ -137,4 +137,7 @@ SELECT p.name, p.age FROM people as p;
 Person person = await find.exec(adapter).oneTo(Person.from);
 ```
 
-[Doc.Find]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/query-library.html
+[Doc.Find]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find-class.html
+[Doc.Find.sel]:
+[Doc.Find.selAll]:
+[Doc.Find.selMany]:
