@@ -2,7 +2,7 @@
 
 # Selecting on table
 
-The table is selected when a new `Find` builder is instantiated. In this example below, find statement will be executed on "people" table.
+The table is selected when a new `Find` builder is instantiated. In the example below, find statement will be executed on "people" table.
 
 ```dart
 var find = Find("people");
