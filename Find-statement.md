@@ -101,7 +101,27 @@ SELECT p.name, p.age FROM people as p;
 
 Use `selMany` method to select multiple columns from a table with a single call.
 
-> TODO
+```dart
+var find = Find("people").selMany(['name', 'age']);
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT name, age FROM people;
+```
+
+Use `table` parameter of `selMany` method to specify which table the column belongs to:
+
+```dart
+var find = Find("people", alias: 'p').selMany(['name', 'age'], table: 'p');
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT p.name, p.age FROM people as p;
+```
 
 # Filtering
 
