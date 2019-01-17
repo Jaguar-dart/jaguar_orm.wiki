@@ -1,4 +1,4 @@
-`Insert` statement builder can be used to insert records into a table. The table to be inserted into is provided during construction of the Insert statement.
+[`Insert`](https://pub.dartlang.org/documentation/jaguar_query/latest/query/Insert-class.html) statement builder can be used to insert records into a table. The table to be inserted into is provided during construction of the Insert statement.
 
 ```dart
 final insert = Insert('person');
