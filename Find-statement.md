@@ -129,7 +129,7 @@ SELECT p.name, p.age FROM people as p;
 
 # Joining
 
-Use `innerJoin`, `leftJoin`, `rightJoin`, `fullJoin`,  and `crossJoin` methods to perform inner, left, right, full and cross joins respectively on SELECT statement.
+Use [`innerJoin`][innerJoin], [`leftJoin`][leftJoin], [`rightJoin`][rightJoin], [`fullJoin`][fullJoin] and [`crossJoin`][crossJoin] methods to perform inner, left, right, full and cross joins respectively on SELECT statement.
 
 The optional `alias` parameter can be used to provide an alias to the joined table. 
 
@@ -158,3 +158,8 @@ Person person = await find.exec(adapter).oneTo(Person.from);
 [Doc.Find.sel]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/sel.html
 [Doc.Find.selAll]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/selAll.html
 [Doc.Find.selMany]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/selMany.html
+[Doc.Find.innerJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/innerJoin.html
+[Doc.Find.leftJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/leftJoin.html
+[Doc.Find.rightJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/rightJoin.html
+[Doc.Find.fullJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/fullJoin.html
+[Doc.Find.crossJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/crossJoin.html
