@@ -38,7 +38,7 @@ The above statement is equivalent to:
 SELECT * FROM people AS p;
 ```
 
-Use `table` optional parameter of `selAll` method to specify all columns of which table shall be fetched.
+Use `table` optional parameter of `selAll` method to specify table from which all columns shall be fetched.
 
 ```dart
 var find = Find("people").selAll('address');
