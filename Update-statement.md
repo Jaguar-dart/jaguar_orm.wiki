@@ -31,17 +31,28 @@ Use `setInt`, ``setString`, `setBool` and `setDateTime` methods to set columns v
 
 # Filtering
 
-> TODO
+`where` method is used to add conditional expression to filter which records will be updated by the statement.
+
+```dart
+final update = Update('person').setValue('name', 'Teja').where(eq('id', 1));
+```
+
+The above statement is equivalent to:
+
+```dart
+UPDATE person SET name='Teja' WHERE id = 1;
+```
+
+Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for find statement's 'where' clause.
+
+`Update` statement also provides various convenience methods to add where conditions with less code using methods `eq`, `ne`, `gt`, `gtEq`, `ltEq`, `lt`, `like` and `between`. Use `and` and `or` methods to build nested conditional expressions.
 
 # Executing the statement
 
 Use the `exec` method to execute an insert statement.
 
 ```dart
-final insert = Insert('person').setValues({
-  'name': 'Teja',
-  'age': 29,
-});
+final update = Update('person').setValue('name', 'Teja').where(eq('id', 1));
 
-await insert.exec(adapter);
+await update.exec(adapter);
 ```
