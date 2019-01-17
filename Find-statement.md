@@ -125,7 +125,21 @@ SELECT p.name, p.age FROM people as p;
 
 # Filtering
 
-> TODO
+`where` method is used to add conditional expression to filter which records will be fetched by the statement.
+
+```dart
+final find = Find('person').selAll().where(eq('id', 1));
+```
+
+The above statement is equivalent to:
+
+```dart
+SELECT * FROM person WHERE id = 1
+```
+
+Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for find statement's 'where' clause.
+
+`Find` statement also provides various convenience methods to add where conditions with less code using methods `eq`, `ne`, `gt`, `gtEq`, `ltEq`, `lt`, `like` and `between`. Use `and` and `or` methods to build nested conditional expressions.
 
 # Joining
 
@@ -146,7 +160,7 @@ The above statement is equivalent to:
 SELECT *, address.* FROM people INNER JOIN address ON people.id = address.pid;
 ```
 
-Refer [Conditional expressions]() article to learn how to conditions for join clause.
+Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for join clause.
 
 # Executing the find statement
 
@@ -163,3 +177,5 @@ Person person = await find.exec(adapter).oneTo(Person.from);
 [Doc.Find.rightJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/rightJoin.html
 [Doc.Find.fullJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/fullJoin.html
 [Doc.Find.crossJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/crossJoin.html
+
+[Wiki.Conditional_expression]: 
