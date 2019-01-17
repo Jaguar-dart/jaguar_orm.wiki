@@ -146,7 +146,7 @@ The above statement is equivalent to:
 SELECT *, address.* FROM people INNER JOIN address ON people.id = address.pid;
 ```
 
-Refer [Conditional expressions]() article to learn how to write join conditions.
+Refer [Conditional expressions]() article to learn how to conditions for join clause.
 
 # Executing the find statement
 
