@@ -4,6 +4,8 @@
 final insert = Insert('person');
 ```
 
+# Setting columns values
+
 Use `setValue` method to set a column in the record.
 
 ```dart
@@ -25,4 +27,17 @@ The above statement is equivalent to:
 INSERT INTO person (name, age) VALUES ('Teja', 29);
 ```
 
-> TODO
+Use `setInt`, ``setString`, `setBool` and `setDateTime` methods to set columns values in a type safe manner.
+
+# Executing the statement
+
+Use the `exec` method to execute an insert statement.
+
+```dart
+final insert = Insert('person').setValues({
+  'name': 'Teja',
+  'age': 29,
+});
+
+await insert.exec(adapter);
+```
