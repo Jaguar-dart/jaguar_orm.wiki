@@ -1,4 +1,4 @@
-`Find` statement builder in Jaguar is equivalent to SQL's `SELECT` statement. It can be used to fetch one or multiple records from the database.
+[`Find`][Doc.Find] statement builder in Jaguar is equivalent to SQL's `SELECT` statement. It can be used to fetch one or multiple records from the database.
 
 # Selecting on table
 
@@ -136,3 +136,5 @@ SELECT p.name, p.age FROM people as p;
 ```
 Person person = await find.exec(adapter).oneTo(Person.from);
 ```
+
+[Doc.Find]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/query-library.html
