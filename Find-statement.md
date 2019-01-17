@@ -138,6 +138,6 @@ Person person = await find.exec(adapter).oneTo(Person.from);
 ```
 
 [Doc.Find]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find-class.html
-[Doc.Find.sel]:
-[Doc.Find.selAll]:
-[Doc.Find.selMany]:
+[Doc.Find.sel]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/sel.html
+[Doc.Find.selAll]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/selAll.html
+[Doc.Find.selMany]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/selMany.html
