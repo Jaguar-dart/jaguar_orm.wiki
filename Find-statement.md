@@ -19,10 +19,12 @@ var find = Find("people", alias: 'p');
 The above statement is equivalent to:
 
 ```sql
-SELECT * from people as p;
+SELECT * FROM people as p;
 ```
 
 # Selecting columns
+
+## Selecting all columns
 
 `selAll` method can be used to request fetching of all columns from the database.
 
@@ -33,8 +35,22 @@ var find = Find("people").selAll();
 The above statement is equivalent to:
 
 ```sql
-SELECT * from people as p;
+SELECT * FROM people AS p;
 ```
+
+Use `table` optional parameter of `selAll` method to specify all columns of which table shall be fetched.
+
+```dart
+var find = Find("people").selAll('address');
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT address.* FROM people AS p ...;
+```
+
+## Selecting columns by name
 
 Individual columns can be selected using `sel` method.
 
@@ -45,59 +61,33 @@ var find = Find("people").sel('name').sel('age');
 The above statement is equivalent to:
 
 ```sql
-SELECT name, age from people;
+SELECT name, age FROM people;
 ```
 
-Use `alias` optional parameter of `sel` method to 
+Use `alias` optional parameter of `sel` method to select with what key the column will be returned as in the result.
+
+```dart
+var find = Find("people").sel('name', alias: 'n').sel('age', alias: 'a');
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT name AS n, age AS a FROM people;
+```
+
+The matching rows will be returned as:
+
+```dart
+{
+  'n': 'Teja',
+  'a': 29,
+}
+```
+
+## Selecting multiple columns with one call
 
 > TODO
-
-
-
-  /// Selects a [column] to be fetched. Use [alias] to alias the column name.
-  Find sel(String column, [String alias]) {
-    _column.add(SelColumn(column, alias));
-    return this;
-  }
-
-  /// Selects a [column] to be fetched. Use [alias] to alias the column name.
-  Find selAll() {
-    _column.add(SelColumn('*'));
-    return this;
-  }
-
-  /// Selects a [column] to be fetched. Use [alias] to alias the column name.
-  Find selAllFromTable(String table) {
-    _column.add(SelColumn('$table.*'));
-    return this;
-  }
-
-  /// Selects many [columns] to be fetched. Use [alias] to alias the column name.
-  Find selMany(Iterable<String> columns, [String alias]) {
-    for (String columnName in columns) {
-      final String name = columnName;
-      _column.add(SelColumn(name));
-    }
-    return this;
-  }
-
-  /// Selects a [column] to be fetched from the [table]. Use [alias] to alias
-  /// the column name.
-  Find selIn(String table, String column, [String alias]) {
-    final String name = table + '.' + column;
-    _column.add(SelColumn(name, alias));
-    return this;
-  }
-
-  /// Selects many [columns] to be fetched in the given [table]. Use [alias] to
-  /// alias the column name.
-  Find selManyIn(String table, List<String> columns) {
-    for (String columnName in columns) {
-      final String name = table + '.' + columnName;
-      _column.add(SelColumn(name));
-    }
-    return this;
-  }
 
 # Filtering
 
