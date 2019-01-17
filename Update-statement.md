@@ -49,7 +49,7 @@ Refer [Conditional expressions][Wiki.Conditional_expression] article to learn ho
 
 # Executing the statement
 
-Use the `exec` method to execute an insert statement.
+Use the `exec` method to execute an update statement.
 
 ```dart
 final update = Update('person').setValue('name', 'Teja').where(eq('id', 1));
