@@ -4,7 +4,7 @@
 * [Insert](https://github.com/Jaguar-dart/jaguar_orm/wiki/Insert-statement)
 * [Upsert](https://github.com/Jaguar-dart/jaguar_orm/wiki/Upsert-statement)
 * [Update](https://github.com/Jaguar-dart/jaguar_orm/wiki/Update-statement)
-* [Delete](https://github.com/Jaguar-dart/jaguar_orm/wiki/Delete-statement)
+* [Remove](https://github.com/Jaguar-dart/jaguar_orm/wiki/Remove-statement)
 * [Create table](https://github.com/Jaguar-dart/jaguar_orm/wiki/Create-table-statement)
 * [Drop table](https://github.com/Jaguar-dart/jaguar_orm/wiki/Drop-table-statement)
 * [Where clause](https://github.com/Jaguar-dart/jaguar_orm/wiki/Conditional-expression)
