@@ -1,4 +1,4 @@
-Remove statement builder is used to remove records from a table. The table from which the records shall be removed is provided during construction of the statement.
+[`Remove`](https://pub.dartlang.org/documentation/jaguar_query/latest/query/Remove-class.html) statement builder is used to remove records from a table. The table from which the records shall be removed is provided during construction of the statement.
 
 ```dart
 final st = Remove('person');
