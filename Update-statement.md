@@ -43,7 +43,7 @@ The above statement is equivalent to:
 UPDATE person SET name='Teja' WHERE id = 1;
 ```
 
-Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for find statement's 'where' clause.
+Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for Update statement's 'where' clause.
 
 `Update` statement also provides various convenience methods to add where conditions with less code using methods `eq`, `ne`, `gt`, `gtEq`, `ltEq`, `lt`, `like` and `between`. Use `and` and `or` methods to build nested conditional expressions.
 
@@ -56,3 +56,5 @@ final update = Update('person').setValue('name', 'Teja').where(eq('id', 1));
 
 await update.exec(adapter);
 ```
+
+[Wiki.Conditional_expression]: https://github.com/Jaguar-dart/jaguar_orm/wiki/Conditional-expression
