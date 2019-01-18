@@ -178,4 +178,4 @@ Person person = await find.exec(adapter).oneTo(Person.from);
 [Doc.Find.fullJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/fullJoin.html
 [Doc.Find.crossJoin]: https://pub.dartlang.org/documentation/jaguar_query/latest/query/Find/crossJoin.html
 
-[Wiki.Conditional_expression]: 
+[Wiki.Conditional_expression]: https://github.com/Jaguar-dart/jaguar_orm/wiki/Conditional-expression
