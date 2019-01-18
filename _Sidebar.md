@@ -9,12 +9,9 @@
 * [Drop table](https://github.com/Jaguar-dart/jaguar_orm/wiki/Drop-table-statement)
 * [Where clause](https://github.com/Jaguar-dart/jaguar_orm/wiki/Conditional-expression)
 
-# Adapter
-
-> TODO
-
 # ORM
 
+* [Adapter](https://github.com/Jaguar-dart/jaguar_orm/wiki/Adapter)
 * Bean
 * Simple table
 * Relations
