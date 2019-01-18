@@ -6,7 +6,7 @@ final st = Remove('person');
 
 # Filtering
 
-`where` method is used to add conditional expression to filter which records will be removed by the statement.
+`where` method is used to specify conditional expression to filter which records will be removed by the statement.
 
 ```dart
 final st = Remove('person').where(eq('id', 1));
@@ -29,3 +29,5 @@ final st = Remove('person').where(eq('id', 1));
 
 await st.exec(adapter);
 ```
+
+[Wiki.Conditional_expression]: https://github.com/Jaguar-dart/jaguar_orm/wiki/Conditional-expression
