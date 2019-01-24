@@ -162,7 +162,9 @@ SELECT *, address.* FROM people INNER JOIN address ON people.id = address.pid;
 
 Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for join clause.
 
-# Order / sort
+# Result rows manipulation
+
+## Order / sort
 
 `orderBy` method can be used to order or sort the retrieved rows in a specific order. The optional `ascending` parameter sets if the ordering shall be ascending or descending.
 
@@ -178,7 +180,7 @@ SELECT * FROM people AS p ORDER BY age ASC;
 
 `orderByMany` lets you add multiple orderby clauses with one call.
 
-# Limit
+## Limit
 
 `limit` method sets the maximum number of rows returned by the query.
 
@@ -194,9 +196,23 @@ The above statement is equivalent to:
 SELECT * FROM people AS p LIMIT 10;
 ```
 
-# Offset
+`limit` can be combined with `offset` to obtain effects similar to pagination.
 
-> TODO
+## Offset
+
+`offset` method can be used to skip initial 'n' number of rows from the returned results.
+
+```dart
+var find = Find("people").selAll().offset(20);
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT * FROM people AS p OFFSET 10;
+```
+
+`offset` can be combined with `limit` to obtain effects similar to pagination.
 
 # Executing the find statement
 
