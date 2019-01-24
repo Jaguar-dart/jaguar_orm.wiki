@@ -26,7 +26,7 @@ Find('people').selAll().where(age <= 25);
 
 Alternatively, `gt`, `gtEq`, `lt` and `ltEq` methods can be used.
 
-Equality operators:
+Equality operators:  
 Dart does not allow `==` and `!=` operators. So we have to use `eq` and `eq` methods:
 
 ```dart
@@ -37,7 +37,7 @@ Find('people').selAll().where(name.eq('Teja'));
 Find('people').selAll().where(name.eq('Harry'));
 ```
 
-Like (%) operator:
+Like (%) operator:  
 ```dart
 Find('people').selAll().where(name % 'Harry%');
 ```
