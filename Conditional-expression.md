@@ -9,7 +9,7 @@ final name = StringField('name');
 final age= IntField('age');
 ```
 
-Comparison operators:
+## Comparison operators  
 ```dart
 // Retrieve all rows where age is greater than 25
 Find('people').selAll().where(age > 25);
@@ -26,7 +26,7 @@ Find('people').selAll().where(age <= 25);
 
 Alternatively, `gt`, `gtEq`, `lt` and `ltEq` methods can be used.
 
-Equality operators:  
+## Equality operators  
 Dart does not allow `==` and `!=` operators. So we have to use `eq` and `eq` methods:
 
 ```dart
@@ -37,9 +37,26 @@ Find('people').selAll().where(name.eq('Teja'));
 Find('people').selAll().where(name.eq('Harry'));
 ```
 
-Like (%) operator:  
+## Like (%) operator    
 ```dart
 Find('people').selAll().where(name % 'Harry%');
 ```
 
 Alternatively, `like` method can be used.
+
+## Between operator
+
+> TODO
+
+# Nested conditions
+
+`&` and `|` operators can be used to build nested conditions.
+
+## Like (%) operator    
+```dart
+Find('people').selAll().where((firstName.eq('Harry') | lastName.eq('Harry')) & age > 25);
+```
+
+# Conditions against other fields
+
+`Field` provides 
