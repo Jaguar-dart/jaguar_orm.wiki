@@ -9,6 +9,7 @@ final name = StringField('name');
 final age= IntField('age');
 ```
 
+Comparison operators:
 ```dart
 // Retrieve all rows where age is greater than 25
 Find('people').selAll().where(age > 25);
@@ -23,19 +24,22 @@ Find('people').selAll().where(age < 25);
 Find('people').selAll().where(age <= 25);
 ```
 
-Dart does not allow `==` and `!=` operators. So we have to use `eq` and `neq` methods:
+Alternatively, `gt`, `gtEq`, `lt` and `ltEq` methods can be used.
+
+Equality operators:
+Dart does not allow `==` and `!=` operators. So we have to use `eq` and `eq` methods:
 
 ```dart
 // Retrieve all rows where age is greater than 25
 Find('people').selAll().where(name.eq('Teja'));
 
 // Retrieve all rows where age is greater than or equal to 25
-Find('people').selAll().where(name.neq('Harry'));
+Find('people').selAll().where(name.eq('Harry'));
 ```
 
+Like (%) operator:
+```dart
+Find('people').selAll().where(name % 'Harry%');
+```
 
-Conditional expressions let us filter rows in 'Find', 'Update' and 'Delete' statements. Jaguar ORM supports a very powerful fluent DSL to write SQL WHERE clauses.
-
-The backbone of a WHERE clause are `Field`, `Cond` (Condition), `Expression`.
-
-{{ TODO }}
+Alternatively, `like` method can be used.
