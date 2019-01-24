@@ -162,6 +162,42 @@ SELECT *, address.* FROM people INNER JOIN address ON people.id = address.pid;
 
 Refer [Conditional expressions][Wiki.Conditional_expression] article to learn how to write conditions for join clause.
 
+# Order / sort
+
+`orderBy` method can be used to order or sort the retrieved rows in a specific order. The optional `ascending` parameter sets if the ordering shall be ascending or descending.
+
+```dart
+var find = Find("people").selAll().orderBy('age');
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT * FROM people AS p ORDER BY age ASC;
+```
+
+`orderByMany` lets you add multiple orderby clauses with one call.
+
+# Limit
+
+`limit` method sets the maximum number of rows returned by the query.
+
+`orderBy` method can be used to order or sort the retrieved rows in a specific order. The optional `ascending` parameter sets if the ordering shall be ascending or descending.
+
+```dart
+var find = Find("people").selAll().limit(10);
+```
+
+The above statement is equivalent to:
+
+```sql
+SELECT * FROM people AS p LIMIT 10;
+```
+
+# Offset
+
+> TODO
+
 # Executing the find statement
 
 ```
