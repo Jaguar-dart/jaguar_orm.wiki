@@ -48,15 +48,14 @@ Alternatively, `like` method can be used.
 
 > TODO
 
-# Nested conditions
+# AND and OR expressions
 
 `&` and `|` operators can be used to build nested conditions.
-
-## Like (%) operator    
+   
 ```dart
 Find('people').selAll().where((firstName.eq('Harry') | lastName.eq('Harry')) & age > 25);
 ```
 
 # Conditions against other fields
 
-`Field` provides 
+> TODO
