@@ -6,7 +6,9 @@ In Jaguar, one-to-one mapping is performed using [`HasOne`][HasOne] and [`Belong
 
 ## Parent model
 
-The linked field in the parent model is annotated with `HasOne` annotation. In this case, User is linked to Address using the `address` field. `HasOne` takes the bean of the referred table as the argument. In this case, `AddressBean`
+The linked field in the parent model is annotated with `HasOne` annotation. In this case, User model is linked to Address model using the `address` field. `HasOne` takes the bean of the referred table as the argument. In this case, `AddressBean`.
+
+`HasOne` basically says: "Model User has a one-to-one relationship with model Address by field address".
 
 ```dart
 class User {
@@ -25,7 +27,9 @@ class User {
 
 ## Referred table
 
-The foreign key in the referred table should be annotated by `BelongsTo` annotation. In this case, `userId` is the foreign key that is used to link a user to the address by user's id. `BelongsTo` annotation takes the bean of the parent table as the argument. In this case, `UserBean`
+The foreign key in the referred table should be annotated by `BelongsTo` annotation. In this case, `userId` is the foreign key that is used to link a user to the address by user's id. `BelongsTo` annotation takes the bean of the parent table as the argument. In this case, `UserBean`.
+
+`BelongsTo` basically says: "Model Address belongs to model User referred by userId field".
 
 ```dart
 class Address {
