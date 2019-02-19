@@ -46,6 +46,8 @@ class Address {
 }
 ```
 
+Use `refCol` argument in `BelongsTo` to specify the matching foreign key column in the parent table. It defaults to `id`.
+
 ## Beans
 
 Templates for `UserBean` and `AddressBean` should be written with members `AddressBean addressBean` and `UserBean userBean` respectively. The generated bean logic will use these fields to perform operation on the linked tables.
