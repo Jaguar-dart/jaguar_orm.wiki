@@ -2,7 +2,9 @@ One to one relationship maps one record in a table to another record in referred
 
 In Jaguar, one-to-one mapping is performed using [`HasOne`][HasOne] and [`BelongsTo`][BelongsTo] annotations. Let us take an user-address example. Each user has an address.
 
-# Parent model
+# How to
+
+## Parent model
 
 The linked field in the parent model is annotated with `HasOne` annotation. In this case, User is linked to Address using the `address` field. `HasOne` takes the bean of the referred table as the argument. In this case, `AddressBean`
 
@@ -21,7 +23,7 @@ class User {
 }
 ```
 
-# Referred table
+## Referred table
 
 The foreign key in the referred table should be annotated by `BelongsTo` annotation. In this case, `userId` is the foreign key that is used to link a user to the address by user's id. `BelongsTo` annotation takes the bean of the parent table as the argument. In this case, `UserBean`
 
@@ -40,7 +42,7 @@ class Address {
 }
 ```
 
-# Beans
+## Beans
 
 Templates for `UserBean` and `AddressBean` should be written with members `AddressBean addressBean` and `UserBean userBean` respectively. The generated bean logic will use these fields to perform operation on the linked tables.
 
@@ -67,13 +69,22 @@ class AddressBean extends Bean<Address> with _AddressBean {
 }
 ```
 
-# Operations
+# Usage
+
+Besides usual CRUD operations, for models with one-to-one relations, Jaguar generates following logic:
+
+1. Cascaded inserts and upserts
+2. Cascaded deletes
+3. Cascaded updates
+4. Auto preload child field
+5. Manual preload child field
+6. Find parent by child instance
 
 ## Cascaded inserts and upserts
 
 > TODO
 
-## Cascaded delete
+## Cascaded deletes
 
 > TODO
 
