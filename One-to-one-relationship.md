@@ -1,4 +1,4 @@
-One to one relationship maps one record in a table to another record in referred table.
+One to one relationship maps one record in a table to another record in a referred table.
 
 In Jaguar, one-to-one mapping is performed using [`HasOne`][HasOne] and [`BelongsTo`][BelongsTo] annotations. Let us take an user-address example. Each user has an address.
 
@@ -134,3 +134,6 @@ final address = await addressBean.findByUser(user.id);
 ```
 
 The `preload` argument to `findByUser` automatically preloads the child field in parent model.
+
+[HasOne]: https://pub.dartlang.org/documentation/jaguar_orm/latest/jaguar_orm/HasOne-class.html
+[BelongsTo]: https://pub.dartlang.org/documentation/jaguar_orm/latest/jaguar_orm/BelongsTo-class.html
