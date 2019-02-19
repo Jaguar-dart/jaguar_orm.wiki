@@ -82,19 +82,44 @@ Besides usual CRUD operations, for models with one-to-one relations, Jaguar gene
 
 ## Cascaded inserts and upserts
 
-> TODO
+`insert` method of parent bean has `cascade` named argument. When this argument is set to true, the child model is automatically inserted into the child table with foreign key filled in.
+
+```dart
+    final user = User()
+      ..id = '1'
+      ..name = 'Teja'
+      ..address = (Address()
+        ..id = '1'
+        ..street = 'Stockholm');
+    await userBean.insert(user, cascade: true);
+```
 
 ## Cascaded deletes
 
-> TODO
+`remove` method of parent bean has `cascade` named argument. When this argument is set to true, the linked child model is automatically removed from the child table by the foreign key.
+
+```dart
+await userBean.remove('1', cascade: true);
+```
 
 ## Cascaded updates
 
-> TODO
+`update` method of parent bean has `cascade` named argument. When this argument is set to true, the linked child model is automatically updated.
+
+```dart
+    User user = await userBean.find('1', preload: true);
+    user.name = 'Teja Hackborn';
+    user.address.street = 'Stockholm, Sweden';
+    await userBean.update(user, cascade: true);
+```
 
 ## Auto preload child field
 
-> TODO
+`find` method of parent bean has `preload` named argument. When this argument is set to true, the child record is automatically fetched and filled into the parent model when a parent record is queried.
+
+```dart
+final user = await userBean.find('1', preload: true);
+```
 
 ## Manual preload child field
 
@@ -102,4 +127,10 @@ Besides usual CRUD operations, for models with one-to-one relations, Jaguar gene
 
 ## Find parent by child instance
 
-> TODO
+The child model can be queried by parent's primary key using the generated `findBy'ParentModel'` (in this case, `findByUser`).
+
+```dart
+final address = await addressBean.findByUser(user.id);
+```
+
+The `preload` argument to `findByUser` automatically preloads the child field in parent model.
