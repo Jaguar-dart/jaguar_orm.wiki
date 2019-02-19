@@ -25,14 +25,6 @@ class Address {
   String userId;
 
   Address({this.id, this.street, this.userId});
-
-  String toString() => "Address($id, $userId, $street)";
-
-  bool operator ==(final other) {
-    if (other is Address)
-      return id == other.id && street == other.street && userId == other.userId;
-    return false;
-  }
 }
 ```
 
