@@ -15,7 +15,7 @@
 * Bean
 * Simple table
 * Relations
-  * One-to-one
+  * [One-to-one](https://github.com/Jaguar-dart/jaguar_orm/wiki/One-to-one-relationship)
   * One-to-many
   * Many-to-many
 * Reflexive
