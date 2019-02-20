@@ -12,7 +12,7 @@
 # ORM
 
 * [Adapter](https://github.com/Jaguar-dart/jaguar_orm/wiki/Adapter)
-* Bean
+* [Bean](https://github.com/Jaguar-dart/jaguar_orm/wiki/Bean)
 * Simple table
 * Relations
   * [One-to-one](https://github.com/Jaguar-dart/jaguar_orm/wiki/One-to-one-relationship)
