@@ -2,6 +2,10 @@ Lets generate Bean for this simple model:
 
 **user.dart**
 ```dart
+// ... imports ...
+
+part 'user.jorm.dart';
+
 class User {
   @PrimaryKey(auto: true, isNullable: false)
   int id;
